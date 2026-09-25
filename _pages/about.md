@@ -33,6 +33,9 @@ I am currently on the job market and am interested in both academic and industry
 {% endif %}
 
 {% include base_path %}
+- **Optimal Spectrum Estimation (of Quantum States)**  
+Ainesh Bakshi, Apoorv Vikram Singh, Xinyu (Norah) Tan  
+*Preprint 2026* [[ArXiv]](https://arxiv.org/abs/2609.30171)  
 - **Fast Schatten $p$-Norms From Rational Approximations**  
 Izzy Detherage, Apoorv Vikram Singh, Nicholas West  
 *Preprint 2026*
