@@ -38,10 +38,10 @@ Ainesh Bakshi, Apoorv Vikram Singh, Xinyu (Norah) Tan
 *QIP 2027* [[ArXiv]](https://arxiv.org/abs/2609.30171)  
 - **Fast Schatten $p$-Norms From Rational Approximations**  
 Izzy Detherage, Apoorv Vikram Singh, Nicholas West  
-*Preprint 2026*  
+*Preprint 2026*  [[Link]] (/files/schatten.pdf)
 - **Faster Spectral Density Estimation for General Symmetric Matrices**  
  Rajarshi Bhattacharjee, Natalia Hajłasz, Cameron Musco, Christopher Musco, Apoorv Vikram Singh   
-*Preprint 2026*  [[Paper]](https://savs95.github.io/files/fastsde.pdf)
+*Preprint 2026*  [[Link]](/files/fastsde.pdf)
 - **ACME: Approximate Chebyshev Moment Estimation for Differentially Private Synthetic Data**  
 Lucas Rosenblatt, Apoorv Vikram Singh, Christopher Musco  
 *TPDP 2026*
